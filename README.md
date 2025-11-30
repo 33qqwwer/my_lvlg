@@ -1,0 +1,2 @@
+# my_lvlg
+我的基于stm32h7的一个lvgl的pc模拟器文件代码，用的图形化是sdl2
